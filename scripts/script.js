@@ -1,83 +1,63 @@
- // Menu responsivo
-        const menuToggle = document.getElementById('menuToggle');
-        const navMenu = document.getElementById('navMenu');
+/* O <script> é carregado no <head>, antes do HTML existir. Por isso tudo aqui
+   espera o DOMContentLoaded — sem isso o arquivo quebrava na primeira linha e
+   nem o menu do celular nem os botões de SWOT respondiam. */
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    // Menu do celular
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    if (menuToggle && navMenu) {
+        menuToggle.setAttribute('aria-expanded', 'false');
 
         menuToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
+            const aberto = navMenu.classList.toggle('active');
+            menuToggle.setAttribute('aria-expanded', String(aberto));
         });
 
-        // Fechar menu ao clicar em um link
-        document.querySelectorAll('nav a').forEach(link => {
+        // Fechar o menu ao clicar em um link
+        navMenu.querySelectorAll('a').forEach(link => {
             link.addEventListener('click', () => {
                 navMenu.classList.remove('active');
+                menuToggle.setAttribute('aria-expanded', 'false');
             });
         });
+    }
 
-        // Animações ao scroll
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
+    // Análise SWOT: mostra e esconde o bloco de cada integrante
+    document.querySelectorAll('.btn-swot').forEach(botao => {
+        const conteudo = botao.nextElementSibling;
+        if (!conteudo) return;
 
-        const observer = new IntersectionObserver(entries => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('fade-in');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, observerOptions);
+        botao.setAttribute('aria-expanded', 'false');
 
-        document.querySelectorAll('.service-card, .team-member, .diferencial-item').forEach(el => {
-            observer.observe(el);
+        botao.addEventListener('click', function () {
+            const aberto = conteudo.classList.toggle('ativo');
+            botao.setAttribute('aria-expanded', String(aberto));
+            botao.textContent = aberto ? 'Ocultar SWOT' : 'Ver Análise SWOT';
         });
+    });
 
-        // Tratamento do formulário
-        function handleFormSubmit(event) {
-            event.preventDefault();
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const message = document.getElementById('message').value;
-
-            // Simular envio
-            console.log('Formulário enviado:', { name, email, message });
-            
-            // Mostrar confirmação
-            alert('Obrigado, ' + name + '! Recebemos sua mensagem e entraremos em contato em breve.');
-            
-            // Limpar formulário
-            document.getElementById('contactForm').reset();
-        }
-
-        // Scroll suave para links internos
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
+    // Rolagem suave dos links internos
+    document.querySelectorAll('a[href^="#"]').forEach(ancora => {
+        ancora.addEventListener('click', function (e) {
+            const alvo = document.querySelector(this.getAttribute('href'));
+            if (alvo) {
                 e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth' });
-                }
-            });
-        });
-
-        document.addEventListener('DOMContentLoaded', function() {
-    // Seleciona todos os botões de SWOT
-    const botoes = document.querySelectorAll('.btn-swot');
-
-    botoes.forEach(botao => {
-        botao.addEventListener('click', function() {
-            // Acha o container SWOT que está logo depois do botão clicado
-            const swotContent = this.nextElementSibling;
-            
-            // Alterna a classe 'ativo' para mostrar ou esconder
-            swotContent.classList.toggle('ativo');
-
-            // Muda o texto do botão
-            if (swotContent.classList.contains('ativo')) {
-                this.textContent = "Ocultar SWOT";
-            } else {
-                this.textContent = "Ver Análise SWOT";
+                alvo.scrollIntoView({ behavior: 'smooth' });
             }
         });
     });
+
 });
+
+/* O HTML chama handleFormSubmit no onsubmit do formulário, então a função
+   precisa continuar existindo no escopo global. */
+function handleFormSubmit(event) {
+    event.preventDefault();
+    const campoNome = document.getElementById('name');
+    const nome = campoNome ? campoNome.value : '';
+    alert('Obrigado, ' + nome + '! Recebemos sua mensagem e entraremos em contato em breve.');
+    event.target.reset();
+}
