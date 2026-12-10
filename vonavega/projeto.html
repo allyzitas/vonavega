@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Demandante e Registro do Projeto - VôNavega</title>
+    <meta name="description" content="Demandante Ana Nery Podologia, demanda, entrevista, requisitos, histórias priorizadas, product backlog e registro das etapas do projeto VôNavega.">
+    <link rel="icon" type="image/png" sizes="256x256" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/script.js"></script>
+    <script src="scripts/video.js" defer></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <div class="logo"><img src="images/image.png" alt="Logo VôNavega"></div>
+                <span>VôNavega</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+            <nav id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="btn-nav">Início</a></li>
+                    <li><a href="#demandante">Demandante</a></li>
+                    <li><a href="#registro">Registro do Projeto</a></li>
+                    <li><a href="#rodape">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CABEÇALHO DA PÁGINA -->
+    <div class="hero page-hero">
+        <div class="hero-content">
+            <p class="eyebrow">Projeto de Extensão &middot; 2025/02</p>
+            <h1>Demandante e Registro do Projeto</h1>
+            <p>Quem é a Ana Nery, o problema que ela trouxe e como a equipe VôNavega organizou, passo a passo, a construção da solução.</p>
+            <nav class="chips" aria-label="Atalhos da página">
+                <a href="#demandante">Demandante</a>
+                <a href="#entrevista">Entrevista</a>
+                <a href="#requisitos">Requisitos</a>
+                <a href="#historias">Histórias</a>
+                <a href="#backlog">Backlog</a>
+                <a href="#registro">Registro</a>
+                <a href="#sprints">Sprints</a>
+                <a href="#documentos">Documentos</a>
+                <a href="#fotos">Fotos</a>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+    <!-- DEMANDANTE -->
+    <section id="demandante">
+        <h2 class="section-title">Nosso Demandante</h2>
+        <p class="demandante-intro">
+            A Ana Nery Podologia é a clínica que a VôNavega atende. A podóloga Ana Nery trabalha
+            com podogeriatria e cuidado com pés diabéticos, ou seja, boa parte dos pacientes dela
+            é justamente o público que a gente ajuda a se virar no digital. Ela precisava sair do
+            boca a boca e do WhatsApp e passar a ser encontrada na internet, com uma presença
+            simples de usar para quem tem pouca familiaridade com tecnologia.
+        </p>
+
+        <div class="demandante-perfil">
+            <img src="images/demandante/ana-nery.jpg" alt="Ana Nery, podóloga responsável pela clínica" class="perfil-foto">
+            <div class="perfil-texto">
+                <img src="images/demandante/logo-ana-nery.png" alt="Logo Ana Nery Podologia" class="perfil-logo">
+                <h3>Ana Nery</h3>
+                <div class="perfil-cargo">Podóloga responsável &middot; Clínica fundada em 2015</div>
+                <p>
+                    Começou como manicure e pedicure, se especializou e migrou para a saúde dos pés.
+                    Tem formação técnica em Podologia pelo Senac/SP e cerca de dez anos de atuação.
+                    Atende de recém-nascidos a idosos, em um espaço com materiais esterilizados e
+                    equipamentos atualizados.
+                </p>
+                <ul class="perfil-tags">
+                    <li>Podogeriatria</li>
+                    <li>Podopediatria</li>
+                    <li>Podoprofilaxia</li>
+                    <li>Pé diabético</li>
+                    <li>Laserterapia</li>
+                    <li>Jato de plasma</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="demandante-colunas">
+            <div class="demandante-bloco">
+                <h4>O problema que ela trouxe</h4>
+                <ul>
+                    <li>Os clientes tinham dificuldade de encontrá-la e de saber quais serviços ela oferece.</li>
+                    <li>Todo agendamento passava pelo WhatsApp, sem nenhum canal próprio.</li>
+                    <li>Dúvidas repetidas sobre duração do tratamento e esterilização dos materiais.</li>
+                </ul>
+            </div>
+            <div class="demandante-bloco">
+                <h4>O que a VôNavega entregou</h4>
+                <ul>
+                    <li>Um site claro, com os procedimentos explicados em linguagem simples.</li>
+                    <li>Fotos do espaço e dos atendimentos, para o paciente saber como será recebido.</li>
+                    <li>Canal de contato e solicitação de agendamento direto pelo site.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="demandante-galeria">
+            <figure>
+                <img src="images/demandante/podogeriatria.jpg" alt="Atendimento de podogeriatria em paciente idosa">
+                <figcaption>Podogeriatria, o cuidado com os pés de pessoas idosas.</figcaption>
+            </figure>
+            <figure>
+                <img src="images/demandante/atendimento-laser.jpg" alt="Ana Nery realizando um procedimento com laser">
+                <figcaption>Tratamento a laser, um dos diferenciais da clínica.</figcaption>
+            </figure>
+            <figure>
+                <img src="images/demandante/procedimento.jpg" alt="Procedimento podológico com materiais esterilizados">
+                <figcaption>Materiais esterilizados em todos os atendimentos.</figcaption>
+            </figure>
+        </div>
+
+        
+        <div class="bloco" id="entrevista">
+            <h3 class="bloco-titulo">Vídeo / entrevista</h3>
+            <p class="lead">Registro da conversa com a demandante para o levantamento da necessidade.</p>
+            <div class="video-wrap">
+                <div class="video-col">
+                    <div class="player" id="playerArea"><div id="player"></div></div>
+                    <div class="ctrl" id="controles" hidden>
+                        <button class="btn btn-azul" id="btnPlay" type="button">Reproduzir</button>
+                        <button class="btn btn-contorno" id="btnReiniciar" type="button">Reiniciar</button>
+                        <button class="btn btn-contorno" id="btnMudo" type="button">Silenciar</button>
+                    </div>
+                </div>
+                <div class="video-texto">
+                    <h4>Sobre o vídeo</h4>
+                    <p>O vídeo é incorporado com a <strong>YouTube IFrame Player API</strong>, que permite controlar a reprodução pela própria página, com os botões abaixo do player.</p>
+                    <p><a class="btn btn-contorno" href="https://youtube.com/shorts/EbgUQIP6bwU" target="_blank" rel="noopener">Abrir no YouTube</a></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bloco" id="requisitos">
+            <h3 class="bloco-titulo">Levantamento de requisitos</h3>
+            <p class="lead">Requisitos derivados do problema apresentado e das histórias de usuário refinadas.</p>
+            <div class="grid2">
+    <div class="card">
+      <h3>Requisitos funcionais</h3>
+      <ul>
+        <li><strong>RF01</strong> — Apresentar a podóloga, formação e experiência.</li>
+        <li><strong>RF02</strong> — Listar serviços, tratamentos e valores.</li>
+        <li><strong>RF03</strong> — Exibir fotos do espaço e dos serviços.</li>
+        <li><strong>RF04</strong> — Exibir contato, localização e procedimentos de higiene e esterilização.</li>
+        <li><strong>RF05</strong> — Permitir agendamento pelo site, com seleção de data e horário disponível.</li>
+        <li><strong>RF06</strong> — Permitir ao paciente consultar, cancelar ou solicitar alteração de agendamentos.</li>
+        <li><strong>RF07</strong> — Enviar confirmação e lembrete de consulta.</li>
+        <li><strong>RF08</strong> — Painel administrativo: cadastrar/alterar horários e gerenciar agendamentos.</li>
+        <li><strong>RF09</strong> — Gerenciar fotos e informações profissionais exibidas no site.</li>
+        <li><strong>RF10</strong> — Notificar a podóloga sobre novos agendamentos.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Requisitos não funcionais</h3>
+      <ul>
+        <li><strong>RNF01</strong> — Interface simples e acessível, pensada para quem tem pouca familiaridade com tecnologia.</li>
+        <li><strong>RNF02</strong> — Responsivo, usável em celular.</li>
+        <li><strong>RNF03</strong> — Evitar choque de horários no agendamento.</li>
+        <li><strong>RNF04</strong> — Dados dos pacientes armazenados em banco de dados, com acesso restrito à podóloga.</li>
+        <li><strong>RNF05</strong> — Linguagem clara, sem jargão técnico.</li>
+      </ul>
+    </div>
+  </div>
+
+        </div>
+
+        <div class="bloco" id="historias">
+            <h3 class="bloco-titulo">Histórias de usuário priorizadas</h3>
+            <p class="lead">As três histórias de maior prioridade definidas com a demandante. O detalhamento completo está nos tópicos <a href="#doc-1">1</a> e <a href="#doc-2">2</a> do registro do projeto.</p>
+            <div class="rolar">
+                <table>
+                    <thead><tr><th>#</th><th>Cód.</th><th>Pra quem?</th><th>O quê?</th><th>Para quê?</th></tr></thead>
+                    <tbody>
+                        <tr><td>1</td><td><strong>108</strong></td><td>Ana Nery</td><td>Precisa realizar o agendamento de forma prática diretamente pelo site</td><td>Implementar um sistema de agendamento online para novos pacientes.</td></tr>
+                        <tr><td>2</td><td><strong>114</strong></td><td>Ana Nery</td><td>Precisa cadastrar e alterar seus horários disponíveis</td><td>Criar uma funcionalidade de gerenciamento dos horários da agenda.</td></tr>
+                        <tr><td>3</td><td><strong>115</strong></td><td>Ana Nery</td><td>Precisa acompanhar sua agenda de atendimentos</td><td>Criar uma área administrativa para visualizar os agendamentos.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <h4 class="sub">Todas as histórias refinadas</h4>
+            <p class="legenda"><i></i> História com prioridade</p>
+            <div class="hist-grupo"><h4>Paciente novo</h4>
+    <ul class="hist">
+      <li>Como paciente novo, quero conhecer a podóloga e sua experiência profissional, para avaliar se me sinto seguro em realizar um atendimento com ela.</li>
+      <li>Como paciente novo, quero visualizar os serviços oferecidos, para identificar qual deles atende à minha necessidade.</li>
+      <li>Como paciente novo, quero visualizar informações sobre os tratamentos realizados, para entender como a podóloga pode me ajudar.</li>
+      <li>Como paciente novo, quero visualizar fotos do espaço de atendimento, para conhecer o ambiente antes de realizar uma consulta.</li>
+      <li>Como paciente novo, quero encontrar informações de contato e localização, para saber como entrar em contato e chegar ao consultório.</li>
+      <li>Como paciente novo, quero consultar os valores dos serviços, para verificar se o atendimento está dentro das minhas possibilidades.</li>
+      <li>Como paciente novo, quero conhecer os procedimentos de higiene, esterilização e segurança utilizados pela podóloga, para me sentir seguro ao realizar um atendimento.</li>
+      <li class="pri">Como paciente novo, quero realizar um agendamento pelo site, para marcar meu primeiro atendimento sem precisar entrar em contato por outros meios.<span class="sel">PRIORIDADE</span></li>
+    </ul>
+  </div>
+
+  <div class="hist-grupo"><h4>Paciente recorrente</h4>
+    <ul class="hist">
+      <li>Como paciente recorrente, quero realizar um novo agendamento de forma rápida, para não precisar repetir informações desnecessárias.</li>
+      <li>Como paciente recorrente, quero visualizar meus próximos atendimentos, para saber a data e o horário da minha consulta.</li>
+      <li>Como paciente recorrente, quero cancelar ou solicitar a alteração de um agendamento, para poder ajustar meu atendimento quando necessário.</li>
+      <li>Como paciente recorrente, quero receber uma confirmação do meu agendamento, para ter certeza de que minha consulta foi registrada.</li>
+      <li>Como paciente recorrente, quero receber um lembrete próximo ao horário da consulta, para evitar esquecer meu atendimento.</li>
+    </ul>
+  </div>
+
+  <div class="hist-grupo"><h4>Podóloga / Admin</h4>
+    <ul class="hist">
+      <li class="pri">Como podóloga, quero cadastrar e alterar meus horários disponíveis, para controlar os períodos em que posso realizar atendimentos.<span class="sel">PRIORIDADE</span></li>
+      <li class="pri">Como podóloga, quero visualizar os agendamentos realizados, para organizar minha agenda de atendimentos.<span class="sel">PRIORIDADE</span></li>
+      <li>Como podóloga, quero confirmar, alterar ou cancelar agendamentos, para manter minha agenda organizada.</li>
+      <li>Como podóloga, quero cadastrar e atualizar informações sobre minha formação e experiência, para apresentar informações profissionais aos pacientes.</li>
+      <li>Como podóloga, quero adicionar, alterar ou remover fotos do espaço e dos serviços, para manter a apresentação do site atualizada.</li>
+      <li>Como podóloga, quero visualizar os dados de contato dos pacientes que realizaram agendamentos, para conseguir entrar em contato quando necessário.</li>
+      <li>Como podóloga, quero receber notificações sobre novos agendamentos, para acompanhar rapidamente as solicitações de atendimento.</li>
+    </ul>
+  </div>
+
+        </div>
+
+        <div class="bloco" id="backlog">
+            <h3 class="bloco-titulo">Product backlog</h3>
+            <p class="lead">Organização do produto em fases, com as histórias prioritárias e as sprints. Scrum Master: Rafael Oliveira Santos &middot; Product Owner: Ana Nery.</p>
+            <figure class="backlog-fig">
+                <a href="images/demandante/product-backlog.png" target="_blank" rel="noopener">
+                    <img src="images/demandante/product-backlog.png" width="935" height="520" alt="Product Backlog em modelo cascata, Sistema web Ana Nery Podóloga, Extensão 2025/02. Histórias prioritárias: 108 agendamento online, 114 gerenciamento de horários e 115 visualização de agendamentos. Fases: 1 Requisitos, 2 Projeto, 3 Implementação (Sprint 1 cadastro, seleção de horários e banco de dados; Sprint 2 agenda, edição, cancelamento e prevenção de conflitos; Sprint 3 painel administrativo, integração e filtros), 4 Testes e 5 Entrega.">
+                </a>
+                <figcaption>Product backlog &mdash; modelo cascata. Clique na imagem para ampliar. Fonte: histórias refinadas, Sprint Backlogs 1 a 3 e atas de reunião.</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- REGISTRO DO PROJETO -->
+    <section id="registro" class="secao-cinza">
+        <h2 class="section-title">Registro do Projeto</h2>
+        <p class="demandante-intro">Acompanhe como a equipe desenvolveu o sistema web para divulgação e gestão da clínica Ana Nery Podologia: sprints, documentos em PDF, entregas parciais, discussões e registros fotográficos.</p>
+
+        <div class="bloco" id="sprints">
+            <h3 class="bloco-titulo">Sprints</h3>
+            <p class="lead">Período e tarefas de cada sprint, com as responsáveis conforme os Sprint Backlogs entregues no Moodle.</p>
+            <ol class="linha">
+    <li>
+      <h4>Sprint 1 — cadastro de pacientes e horários disponíveis</h4>
+      <p class="periodo">06/10 à 13/10</p>
+      <div class="rolar"><table>
+        <thead><tr><th>Cód.</th><th>Tarefa</th><th>Responsável</th></tr></thead>
+        <tbody>
+          <tr><td>105.1</td><td>Criar página de cadastro e consulta de pacientes</td><td>Rafael Santos</td></tr>
+          <tr><td>105.2</td><td>Implementar inclusão, edição e exclusão de pacientes</td><td>Guilherme Fernandes</td></tr>
+          <tr><td>105.3</td><td>Integrar cadastro de pacientes ao banco de dados</td><td>Alanis Ortolani</td></tr>
+          <tr><td>108.1</td><td>Criar catálogo de horários disponíveis</td><td>Arthur Alves</td></tr>
+          <tr><td>108.2</td><td>Implementar seleção de data e horário</td><td>Guilherme Naidhig</td></tr>
+          <tr><td>108.3</td><td>Integrar horários disponíveis ao sistema de agendamento</td><td>Gabriel Rodrigues</td></tr>
+        </tbody></table></div>
+      <div class="docs"><a class="btn btn-contorno" href="#doc-3">Ver Sprint Backlog #1</a><a class="btn btn-contorno" href="#doc-4">Ver Ata da reunião</a></div>
+    </li>
+    <li>
+      <h4>Sprint 2 — agenda de horários e regras de agendamento</h4>
+      <p class="periodo">21/10 à 09/11</p>
+      <div class="rolar"><table>
+        <thead><tr><th>Cód.</th><th>Tarefa</th><th>Responsável</th></tr></thead>
+        <tbody>
+          <tr><td>111.1</td><td>Criar a estrutura visual (visão diária, semanal ou mensal) da agenda de horários</td><td>Rafael Santos</td></tr>
+          <tr><td>111.2</td><td>Conectar a interface gráfica às rotas da API (CodProd 105) para exibição e manipulação dinâmica em tempo real</td><td>Guilherme Fernandes</td></tr>
+          <tr><td>111.3</td><td>Implementar indicadores visuais para o status de cada horário</td><td>Alanis Ortolani</td></tr>
+          <tr><td>111.4</td><td>Adicionar seletores de data, filtros por status, profissional ou usuário</td><td>Arthur Alves</td></tr>
+          <tr><td>105.4</td><td>Permitir a edição e reagendamento de horários existentes</td><td>Guilherme Naidhig</td></tr>
+          <tr><td>105.5</td><td>Implementar o cancelamento ou remoção de blocos de horários</td><td>Gabriel Rodrigues</td></tr>
+          <tr><td>105.6</td><td>Desenvolver a lógica no backend para evitar choque de horários</td><td>Alanis Ortolani</td></tr>
+        </tbody></table></div>
+      <div class="docs"><a class="btn btn-contorno" href="#doc-5">Ver Sprint Backlog #2</a><a class="btn btn-contorno" href="#doc-6">Ver Ata da reunião</a></div>
+    </li>
+    <li>
+      <h4>Sprint 3 — página de agendamentos e painel administrativo</h4>
+      <p class="periodo">10/11 à 15/12</p>
+      <div class="rolar"><table>
+        <thead><tr><th>Cód.</th><th>Tarefa</th><th>Responsável</th></tr></thead>
+        <tbody>
+          <tr><td>101.1</td><td>Criar estrutura inicial da página de agendamentos</td><td>Rafael Santos</td></tr>
+          <tr><td>101.2</td><td>Implementar a organização visual dos agendamentos</td><td>Guilherme Fernandes</td></tr>
+          <tr><td>101.3</td><td>Adicionar elementos de navegação e acesso às funções administrativas</td><td>Alanis Ortolani</td></tr>
+          <tr><td>111.5</td><td>Criar painel administrativo para visualização dos agendamentos</td><td>Arthur Alves</td></tr>
+          <tr><td>111.6</td><td>Integrar o painel administrativo ao banco de dados para consultar os agendamentos</td><td>Guilherme Naidhig</td></tr>
+          <tr><td>111.7</td><td>Implementar filtros de agendamento</td><td>Gabriel Rodrigues</td></tr>
+        </tbody></table></div>
+      <div class="docs"><a class="btn btn-contorno" href="#doc-7">Ver Sprint Backlog #3</a><a class="btn btn-contorno" href="#doc-8">Ver Ata da reunião</a></div>
+    </li>
+  </ol>
+        </div>
+
+        <div class="bloco" id="documentos">
+            <h3 class="bloco-titulo">Documentos do projeto</h3>
+            <p class="lead">Cada PDF é um tópico. Clique no título para abrir, ler aqui mesmo ou baixar o arquivo.</p>
+            <div class="topicos">
+      <details class="topico" id="doc-1">
+        <summary>
+          <span class="topico-num">Tópico 1</span>
+          <span class="topico-titulo">Histórias refinadas — Atividade de Curricularização da Extensão</span>
+          <span class="topico-tag">PDF &middot; 2 páginas</span>
+        </summary>
+        <div class="topico-corpo">
+          <p>Submissão das histórias refinadas (2025/02): 20 histórias de usuário divididas entre paciente novo (8), paciente recorrente (5) e podóloga/admin (7). As marcadas em amarelo são as de prioridade: agendamento pelo site, cadastro e alteração de horários e visualização dos agendamentos.</p>
+          <div class="docs">
+            <a class="btn btn-azul" href="docs/historias-refinadas.pdf" target="_blank" rel="noopener">Abrir em nova aba</a>
+            <a class="btn btn-contorno" href="docs/historias-refinadas.pdf" download>Baixar PDF</a>
+          </div>
+          <iframe class="pdf" src="docs/historias-refinadas.pdf" title="Histórias refinadas — Atividade de Curricularização da Extensão" loading="lazy"></iframe>
+        </div>
+      </details>
+      <details class="topico" id="doc-2">
+        <summary>
+          <span class="topico-num">Tópico 2</span>
+          <span class="topico-titulo">Histórias do usuário priorizadas (108, 114 e 115)</span>
+          <span class="topico-tag">PDF &middot; 1 página</span>
+        </summary>
+        <div class="topico-corpo">
+          <p>Tabela com as três histórias priorizadas, informando para quem, o quê e para quê: 108 (agendamento online), 114 (gerenciamento de horários) e 115 (área administrativa para visualizar os agendamentos).</p>
+          <div class="docs">
+            <a class="btn btn-azul" href="docs/historias-priorizadas.pdf" target="_blank" rel="noopener">Abrir em nova aba</a>
+            <a class="btn btn-contorno" href="docs/historias-priorizadas.pdf" download>Baixar PDF</a>
+          </div>
+          <iframe class="pdf" src="docs/historias-priorizadas.pdf" title="Histórias do usuário priorizadas (108, 114 e 115)" loading="lazy"></iframe>
+        </div>
+      </details>
+      <details class="topico" id="doc-3">
+        <summary>
+          <span class="topico-num">Tópico 3</span>
+          <span class="topico-titulo">Sprint 1 — Sprint Backlog #1 (06/10 à 13/10)</span>
+          <span class="topico-tag">PDF &middot; 1 página</span>
+        </summary>
+        <div class="topico-corpo">
+          <p>Seis tarefas distribuídas entre a equipe: cadastro e consulta de pacientes (105.1 a 105.3) e catálogo de horários disponíveis (108.1 a 108.3).</p>
+          <div class="docs">
+            <a class="btn btn-azul" href="docs/sprint-1-backlog.pdf" target="_blank" rel="noopener">Abrir em nova aba</a>
+            <a class="btn btn-contorno" href="docs/sprint-1-backlog.pdf" download>Baixar PDF</a>
+          </div>
+          <iframe class="pdf" src="docs/sprint-1-backlog.pdf" title="Sprint 1 — Sprint Backlog #1 (06/10 à 13/10)" loading="lazy"></iframe>
+        </div>
+      </details>
+      <details class="topico" id="doc-4">
+        <summary>
+          <span class="topico-num">Tópico 4</span>
+          <span class="topico-titulo">Sprint 1 — Ata da reunião</span>
+          <span class="topico-tag">PDF &middot; 1 página</span>
+        </summary>
+        <div class="topico-corpo">
+          <p>Submissão do Product Backlog, com as informações e atribuições conforme a planilha-modelo. Em seguida, submissão da primeira Sprint a partir do primeiro produto do backlog, com divisão das tarefas. A planilha foi exportada em PDF e enviada pelo Moodle.</p>
+          <div class="docs">
+            <a class="btn btn-azul" href="docs/ata-sprint-1.pdf" target="_blank" rel="noopener">Abrir em nova aba</a>
+            <a class="btn btn-contorno" href="docs/ata-sprint-1.pdf" download>Baixar PDF</a>
+          </div>
+          <iframe class="pdf" src="docs/ata-sprint-1.pdf" title="Sprint 1 — Ata da reunião" loading="lazy"></iframe>
+        </div>
+      </details>
+      <details class="topico" id="doc-5">
+        <summary>
+          <span class="topico-num">Tópico 5</span>
+          <span class="topico-titulo">Sprint 2 — Sprint Backlog #2 (21/10 à 09/11)</span>
+          <span class="topico-tag">PDF &middot; 1 página</span>
+        </summary>
+        <div class="topico-corpo">
+          <p>Sete tarefas: agenda de horários (111.1 a 111.4), edição e reagendamento (105.4), cancelamento ou remoção de blocos (105.5) e lógica para evitar choque de horários (105.6).</p>
+          <div class="docs">
+            <a class="btn btn-azul" href="docs/sprint-2-backlog.pdf" target="_blank" rel="noopener">Abrir em nova aba</a>
+            <a class="btn btn-contorno" href="docs/sprint-2-backlog.pdf" download>Baixar PDF</a>
+          </div>
+          <iframe class="pdf" src="docs/sprint-2-backlog.pdf" title="Sprint 2 — Sprint Backlog #2 (21/10 à 09/11)" loading="lazy"></iframe>
+        </div>
+      </details>
+      <details class="topico" id="doc-6">
+        <summary>
+          <span class="topico-num">Tópico 6</span>
+          <span class="topico-titulo">Sprint 2 — Ata da reunião</span>
+          <span class="topico-tag">PDF &middot; 1 página</span>
+        </summary>
+        <div class="topico-corpo">
+          <p>Início com testes das funções da sprint 1, verificando a usabilidade de criar e editar horários disponíveis no banco de dados. Depois, envio do Product Backlog e da segunda Sprint, com divisão das tarefas e entrega em PDF pelo Moodle.</p>
+          <div class="docs">
+            <a class="btn btn-azul" href="docs/ata-sprint-2.pdf" target="_blank" rel="noopener">Abrir em nova aba</a>
+            <a class="btn btn-contorno" href="docs/ata-sprint-2.pdf" download>Baixar PDF</a>
+          </div>
+          <iframe class="pdf" src="docs/ata-sprint-2.pdf" title="Sprint 2 — Ata da reunião" loading="lazy"></iframe>
+        </div>
+      </details>
+      <details class="topico" id="doc-7">
+        <summary>
+          <span class="topico-num">Tópico 7</span>
+          <span class="topico-titulo">Sprint 3 — Sprint Backlog #3 (10/11 à 15/12)</span>
+          <span class="topico-tag">PDF &middot; 1 página</span>
+        </summary>
+        <div class="topico-corpo">
+          <p>Seis tarefas: página de agendamentos (101.1 a 101.3), painel administrativo (111.5), integração com o banco de dados (111.6) e filtros de agendamento (111.7).</p>
+          <div class="docs">
+            <a class="btn btn-azul" href="docs/sprint-3-backlog.pdf" target="_blank" rel="noopener">Abrir em nova aba</a>
+            <a class="btn btn-contorno" href="docs/sprint-3-backlog.pdf" download>Baixar PDF</a>
+          </div>
+          <iframe class="pdf" src="docs/sprint-3-backlog.pdf" title="Sprint 3 — Sprint Backlog #3 (10/11 à 15/12)" loading="lazy"></iframe>
+        </div>
+      </details>
+      <details class="topico" id="doc-8">
+        <summary>
+          <span class="topico-num">Tópico 8</span>
+          <span class="topico-titulo">Sprint 3 — Ata da reunião</span>
+          <span class="topico-tag">PDF &middot; 1 página</span>
+        </summary>
+        <div class="topico-corpo">
+          <p>Retomada das entregas da terceira Sprint, com foco em definir o produto adequado para cada tarefa do Sprint Backlog. Após o alinhamento do escopo, envio da sprint, conferência da planilha e entrega em PDF pelo Moodle.</p>
+          <div class="docs">
+            <a class="btn btn-azul" href="docs/ata-sprint-3.pdf" target="_blank" rel="noopener">Abrir em nova aba</a>
+            <a class="btn btn-contorno" href="docs/ata-sprint-3.pdf" download>Baixar PDF</a>
+          </div>
+          <iframe class="pdf" src="docs/ata-sprint-3.pdf" title="Sprint 3 — Ata da reunião" loading="lazy"></iframe>
+        </div>
+      </details>
+            </div>
+        </div>
+
+        <div class="bloco" id="entregas">
+            <h3 class="bloco-titulo">Entregas parciais</h3>
+            <p class="lead">O que foi entregue ao fim de cada etapa.</p>
+            <div class="rolar"><table>
+                <thead><tr><th>Entrega</th><th>Conteúdo</th><th>Documento</th></tr></thead>
+                <tbody>
+                    <tr><td>Histórias refinadas</td><td>20 histórias de usuário (paciente novo, paciente recorrente e podóloga/admin), com 3 priorizadas</td><td><a href="#doc-1">Tópico 1</a> &middot; <a href="#doc-2">Tópico 2</a></td></tr>
+                    <tr><td>Product Backlog</td><td>Modelo cascata com as histórias 108, 114 e 115 e as três sprints</td><td><a href="#backlog">Ver imagem</a></td></tr>
+                    <tr><td>Sprint 1</td><td>Cadastro/consulta de pacientes e catálogo de horários disponíveis</td><td><a href="#doc-3">Tópico 3</a> &middot; <a href="#doc-4">Tópico 4</a></td></tr>
+                    <tr><td>Sprint 2</td><td>Agenda de horários, status, filtros, edição, cancelamento e regra contra choque de horários</td><td><a href="#doc-5">Tópico 5</a> &middot; <a href="#doc-6">Tópico 6</a></td></tr>
+                    <tr><td>Sprint 3</td><td>Página de agendamentos e painel administrativo com filtros</td><td><a href="#doc-7">Tópico 7</a> &middot; <a href="#doc-8">Tópico 8</a></td></tr>
+                    <tr><td>Site institucional</td><td>Site VôNavega publicado</td><td><a href="https://github.com/rafxxsz/-extananery" target="_blank" rel="noopener">Repositório</a></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+
+        <div class="bloco" id="discussoes">
+            <h3 class="bloco-titulo">Discussões da equipe</h3>
+            <p class="lead">Pontos de decisão registrados nas reuniões.</p>
+            <div class="grid2">
+                <div class="card"><h4>Prioridades do produto</h4><p>A equipe priorizou o agendamento pelo site e, para a podóloga, o cadastro de horários e a visualização dos agendamentos: o núcleo do sistema.</p></div>
+                <div class="card"><h4>Testes entre sprints</h4><p>Antes de avançar na sprint 2, o grupo testou a criação e edição de horários no banco de dados feitos na sprint 1.</p></div>
+                <div class="card"><h4>Produto de cada tarefa</h4><p>Na sprint 3, a equipe discutiu qual produto deveria resultar de cada tarefa (página, painel, integração, filtros) para alinhar escopo e entendimento.</p></div>
+            </div>
+        </div>
+
+        <div class="bloco" id="fotos">
+            <h3 class="bloco-titulo">Registros fotográficos</h3>
+            <p class="lead">Fotos das reuniões, visitas e atividades do projeto.</p>
+            <div class="fotos">
+                <!-- Para adicionar uma foto: coloque o arquivo em images/registro/ e troque o bloco .foto-slot por:
+                <figure><img src="images/registro/NOME.jpg" alt="Descrição"><figcaption>Legenda — data</figcaption></figure> -->
+                <div class="foto-slot">Adicionar foto: reunião da Sprint 1</div>
+                <div class="foto-slot">Adicionar foto: reunião da Sprint 2</div>
+                <div class="foto-slot">Adicionar foto: reunião da Sprint 3</div>
+                <div class="foto-slot">Adicionar foto: visita / entrevista com a demandante</div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="rodape">
+        <div class="footer-topo">
+            <h2 class="footer-titulo">Contato da clínica <span>Ana Nery Podologia</span></h2>
+            <div class="footer-dados">
+                <div class="dado-item">
+                    <span class="dado-icone">📍</span>
+                    <div>
+                        <h4>Onde fica</h4>
+                        <p>Av. Santa Ifigênia, 460 &ndash; Vila Paraíso<br>Guarulhos, SP &ndash; 07242-100</p>
+                    </div>
+                </div>
+                <div class="dado-item">
+                    <span class="dado-icone">🕐</span>
+                    <div>
+                        <h4>Atendimento</h4>
+                        <p>Seg-Sex: 08h às 18h<br>Sáb: 08h às 14h</p>
+                    </div>
+                </div>
+                <div class="dado-item">
+                    <span class="dado-icone">📱</span>
+                    <div>
+                        <h4>Contato da clínica</h4>
+                        <p><a href="tel:+5511968275109">(11) 96827-5109</a><br>
+                        <a href="https://www.instagram.com/ananerypodologa/" target="_blank" rel="noopener">@ananerypodologa</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-base">
+            <p>&copy; 2025 VôNavega - Inclusão Digital para Idosos. Todos os direitos reservados.</p>
+            <p>Transformando vidas através da tecnologia acessível.</p>
+            <p class="footer-links"><a href="index.html">Início</a> &middot; <a href="projeto.html">Demandante e Projeto</a> &middot; <a href="https://github.com/rafxxsz/-extananery" target="_blank" rel="noopener">Repositório</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
